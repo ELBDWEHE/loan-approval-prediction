@@ -43,22 +43,18 @@ Target Variable:
 ## Project Structure
 
 ```text
-loan project/
-│
+loan-approval-prediction/
 ├── data/
-│   ├── raw/
-│   └── processed/
-│
+│   └── raw/
+│       └── loan_approval_dataset.csv
 ├── images/
-│
+│   ├── random_forest_confusion_matrix.png
+│   └── xgboost_confusion_matrix.png
 ├── models/
 │   └── loan_approval_model.pkl
-│
 ├── notebooks/
 │   └── loan_approval_project.ipynb
-│
-├── src/
-│
+├── requirements.txt
 └── README.md
 ```
 
